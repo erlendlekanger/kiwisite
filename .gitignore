@@ -39,3 +39,11 @@ bwa_extract_screenshots/
 
 # Optional: large local notes (remove this line if you want notes in git)
 # bwa_extract_notes.txt
+engine/state/
+engine/state_demo/
+engine_run.log
+__pycache__/
+*.pyc
+.env*
+.vercel/*
+!.vercel/project.json
